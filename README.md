@@ -1,30 +1,44 @@
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rjzxui" alt="rjzxui" /></a> </p>
+<img src="assets/banner.svg" alt="KALA. Rishaan Kala, Full Stack Developer and independent builder." width="100%">
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+</div>
 
-- 🔭 I’m currently working on [Gearzly](gearzly.makes.fyi)
+<img src="assets/h-about.svg" alt="01 About" width="100%">
 
-- 🌱 I’m currently learning **Cybersecurity**
+**I'm Rishaan, a full stack developer and independent builder based in Mumbai.**
 
-- 👨‍💻 All of my projects are available at [https://www.rishaankala.space/](https://www.rishaankala.space/)
+I build web applications, developer tools and automation that turn ambitious ideas into working products. I like software that is fast, honest about what it does, and designed with the same care as the code behind it.
 
-- 💬 Ask me about **react , aviation and ai-research**
+[**Portfolio: rishaankala.space**](https://www.rishaankala.space/) · [**LinkedIn**](https://www.linkedin.com/in/rishaankala)
 
-- 📫 How to reach me **rishaankalaaa@gmail.com**
+<img src="assets/h-focus.svg" alt="02 Focus" width="100%">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rishaankala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rishaankala" height="30" width="40" /></a>
-<a href="https://instagram.com/rizzhaaan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rizzhaaan" height="30" width="40" /></a>
-</p>
+| Developer tooling | Flight-sim software | AI agents and workflows |
+|:--|:--|:--|
+| CLIs, editor extensions and automation that remove repetitive work. | Tools around Microsoft Flight Simulator and VATSIM, from telemetry to flight analysis. | Building apps on top of LLMs and agent-style workflows. |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<img src="assets/h-stack.svg" alt="03 Stack" width="100%">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rjzxui&show_icons=true&locale=en&layout=compact" alt="rjzxui" /></p>
+<img src="assets/stack.svg" alt="Tech stack. Languages: TypeScript, JavaScript, Python, HTML, CSS. Frontend: React, Next.js, Tailwind CSS, Vite. Backend and data: Node.js, Flask, PostgreSQL, SQLite, Supabase, Gemini API. Tooling and design: Git, VS Code, Figma." width="100%">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rjzxui&show_icons=true&locale=en" alt="rjzxui" /></p>
+<img src="assets/h-projects.svg" alt="04 Projects" width="100%">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rjzxui&" alt="rjzxui" /></p>
+| Project | What it is |
+|:--|:--|
+| [**AeroTrace**](https://github.com/rjzxui/aerotrace) | A local flight recorder for Microsoft Flight Simulator: real-time telemetry, interactive route mapping, flight analysis, synchronized charts, post-flight reports and SQLite persistence. |
+| [**GitPusher**](https://github.com/rjzxui/gitpusher) | A configurable VS Code extension that automates Git workflows (staging, commits, pull/rebase and optional tests) from the status bar or Command Palette, stopping safely on conflicts or failed checks. |
+| [**Obsidian Vault CLI**](https://github.com/rjzxui/obsidian-vault-cli) | A command-line tool, `obs`, for managing and automating Obsidian vaults with 100+ commands and direct file access. |
+| [**KaamKa**](https://github.com/rjzxui/kaamka) | A hackathon MVP (HACKDAY 1.0) that matches idle spaces and equipment with people who need them. Next.js, Supabase and Gemini; the data in it is demo data. [Live demo](https://kaamka-delta.vercel.app) |
+| [**Student Burnout Dashboard**](https://github.com/rjzxui/Student-Burnout-Dashboard) | An offline-first academic planner with a burnout-risk engine, adaptive study planning and exam tracking. Data stays local. |
+| [**Gearzily**](https://gearzly.makes.fyi) | A live website for showcasing gaming gear and setups. |
+
+<img src="assets/h-contact.svg" alt="05 Contact" width="100%">
+
+<a href="https://github.com/rjzxui"><img src="assets/btn-github.svg" alt="GitHub: github.com/rjzxui" width="240"></a>
+<a href="https://www.linkedin.com/in/rishaankala"><img src="assets/btn-linkedin.svg" alt="LinkedIn: in/rishaankala" width="240"></a>
+<a href="https://www.rishaankala.space/"><img src="assets/btn-portfolio.svg" alt="Portfolio: rishaankala.space" width="240"></a>
+
+<br>
+
+<img src="assets/closing.svg" alt="Build things that work. Then make them beautiful." width="100%">
